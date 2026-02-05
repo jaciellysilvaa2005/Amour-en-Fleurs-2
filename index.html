@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Amour en Fleurs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fffafc;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #b3005e;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .controls button {
+      padding: 5px 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .total {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .btn-whatsapp {
+      display: block;
+      width: 100%;
+      margin-top: 20px;
+      padding: 15px;
+      background: #25d366;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🌸 Amour en Fleurs 🌸</h1>
+
+<div class="item">
+  <div>
+    <strong>Mini Margarida 🌼</strong><br>
+    R$4,00
+  </div>
+  <div class="controls">
+    <button onclick="alterarQuantidade('mini', -1)">−</button>
+    <span id="mini">0</span>
+    <button onclick="alterarQuantidade('mini', 1)">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <div>
+    <strong>Rosa 🥀</strong><br>
+    R$10,00
+  </div>
+  <div class="controls">
+    <button onclick="alterarQuantidade('rosa', -1)">−</button>
+    <span id="rosa">0</span>
+    <button onclick="alterarQuantidade('rosa', 1)">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <div>
+    <strong>Girassol 🌻</strong><br>
+    R$15,00
+  </div>
+  <div class="controls">
+    <button onclick="alterarQuantidade('girassol', -1)">−</button>
+    <span id="girassol">0</span>
+    <button onclick="alterarQuantidade('girassol', 1)">+</button>
+  </div>
+</div>
+
+<div class="total">
+  Total: R$ <span id="total">0.00</span>
+</div>
+
+<button class="btn-whatsapp" onclick="finalizarPedido()">
+  Finalizar pedido via WhatsApp 📲
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
